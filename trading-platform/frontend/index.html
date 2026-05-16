@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trading Platform</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #1a1a2e; color: white; }
+        h1 { text-align: center; color: #4ecca3; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .card { background: #16213e; padding: 15px; margin: 10px 0; border-radius: 8px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { padding: 8px; text-align: left; border-bottom: 1px solid #0f3460; }
+        th { background-color: #0f3460; }
+        .buy { color: #4ecca3; }
+        .sell { color: #e94560; }
+        #price-display { font-size: 2em; text-align: center; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Trading Platform Dashboard</h1>
+        
+        <div class="card">
+            <h2>Live Prices</h2>
+            <div id="price-display">Loading...</div>
+        </div>
+
+        <div class="card">
+            <h2>Active Signals</h2>
+            <table id="signals-table">
+                <thead>
+                    <tr><th>Symbol</th><th>Side</th><th>Entry</th><th>SL</th><th>TP1</th><th>TP2</th><th>School</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>Active Trades</h2>
+            <table id="trades-table">
+                <thead>
+                    <tr><th>Symbol</th><th>Side</th><th>Entry</th><th>Current PnL</th><th>Result</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
